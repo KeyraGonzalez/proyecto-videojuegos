@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Análisis de Videojuegos - El Impacto Global</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; background-color: #f4f7f9; display: flex; }
+        .sidebar { width: 250px; background-color: #34495e; padding: 20px; box-shadow: 2px 0 10px rgba(0,0,0,0.2); position: fixed; height: 100%; color: #ecf0f1; }
+        .sidebar h2 { text-align: center; margin-top: 0; color: #fff; border-bottom: 2px solid #5d6d7e; padding-bottom: 10px; }
+        .sidebar nav a { display: block; padding: 12px 15px; margin: 10px 0; border-radius: 5px; text-decoration: none; color: #ecf0f1; transition: background-color 0.3s, color 0.3s; }
+        .sidebar nav a:hover { background-color: #5d6d7e; color: #fff; }
+        .main-content { margin-left: 250px; padding: 40px; flex-grow: 1; }
+        .section { background-color: #fff; padding: 30px; margin-bottom: 20px; border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
+        h1, h3 { color: #34495e; }
+        p { line-height: 1.6; color: #555; }
+        .chart-container { width: 100%; height: 600px; border: none; }
+    </style>
+</head>
+<body>
+
+    <div class="sidebar">
+        <h2>Análisis de Videojuegos</h2>
+        <nav>
+            <a href="#introduccion">Introducción</a>
+            <a href="#tendencias">Tendencias Regionales</a>
+            <a href="#generos">Análisis de Géneros</a>
+            <a href="#editoras">Editoras Dominantes</a>
+            <a href="#plataformas">Plataformas Clave</a>
+            <a href="#ventas-por-año">Ventas por Año</a>
+        </nav>
+    </div>
+
+    <div class="main-content">
+        <div id="introduccion" class="section">
+            <h1>El Impacto Global de los Videojuegos</h1>
+            <p><strong>Un análisis del mercado y las tendencias a lo largo del tiempo.</strong></p>
+            <p>Este proyecto explora la industria de los videojuegos desde una perspectiva global, analizando cómo las ventas se distribuyen por región, los géneros más populares y las editoras que han dominado el mercado a través de los años.</p>
+        </div>
+
+        <div id="tendencias" class="section">
+            <h3>Tendencias Regionales</h3>
+            <p>Este gráfico de líneas muestra la evolución de las ventas totales de videojuegos en las principales regiones (Norteamérica, Europa y Japón) a lo largo del tiempo.</p>
+            <iframe class="chart-container" src="tendencias_regionales.html"></iframe>
+        </div>
+
+        <div id="generos" class="section">
+            <h3>Análisis de Géneros</h3>
+            <p>Descubre los 10 géneros de videojuegos más populares y su impacto en las ventas globales, revelando las preferencias de los jugadores a nivel mundial.</p>
+            <iframe class="chart-container" src="top_generos.html"></iframe>
+        </div>
+
+        <div id="editoras" class="section">
+            <h3>Editoras Dominantes</h3>
+            <p>Un gráfico circular que muestra la cuota de mercado global de las principales editoras de videojuegos, destacando a los gigantes de la industria.</p>
+            <iframe class="chart-container" src="editoras_dominantes.html"></iframe>
+        </div>
+        
+        <div id="plataformas" class="section">
+            <h3>Plataformas Clave</h3>
+            <p>Un gráfico de barras que muestra las plataformas de videojuegos con las mayores ventas a nivel global, revelando qué consolas han sido las más influyentes históricamente.</p>
+            <iframe class="chart-container" src="plataformas_clave.html"></iframe>
+        </div>
+
+        <div id="ventas-por-año" class="section">
+            <h3>Ventas por Año</h3>
+            <p>Este gráfico de área muestra el total de ventas globales de videojuegos por año, identificando los picos y valles de la industria a lo largo del tiempo.</p>
+            <iframe class="chart-container" src="ventas_por_año.html"></iframe>
+        </div>
+    </div>
+
+</body>
+</html>
